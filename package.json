@@ -1,0 +1,13 @@
+{
+  "name": "vite-command-lock-pid-reuse-repro",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "repro": "node repro.mjs && vite",
+    "start": "vite"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
